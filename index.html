@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeNoJutsu Drone</title>
+<link rel="stylesheet" href="drone.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">
+        <img src="dronelogo.png">
+    </div>
+
+    <!-- Nav Links -->
+    <div class="nav-links" id="navLinks">
+        <ul id="navMenu">
+            <li>Home</li>
+            <li>Products</li>
+            <li>Components</li>
+            <li>Support</li>
+            <li>Find Store</li>
+        </ul>
+    </div>
+
+    <!-- Nav Icons & Hamburger -->
+    <div style="display:flex; align-items:center; gap:15px;">
+        <div class="nav-icons">
+            <i class="fas fa-search"></i>
+            <i class="fas fa-user"></i>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<main class="hero">
+    <div class="hero-text">
+        <h2><span>PHANTOM 4 </span><em>PRO</em></h2>
+        <p>View Smartly with Drones</p>
+        <button>Learn More</button>
+    </div>
+    <div class="hero-image">
+        <img src="phantom_upscaled.png" alt="image here">
+    </div>
+</main>
+<section class="bottom-cont">
+        <div class="card">
+            <span>4K</span>
+            <p>Camera Type</p>
+        </div>
+        
+        <div class="card">
+            <span>4K</span>
+            <p>Camera Type</p>
+        </div>
+        
+        <div class="card">
+            <span>4K</span>
+            <p>Camera Type</p>
+        </div>
+        
+        <div class="card">
+            <span>4K</span>
+            <p>Camera Type</p>
+        </div>
+</section>
+
+<script>
+const hamburger = document.getElementById('hamburger');
+const navMenu = document.getElementById('navMenu');
+
+hamburger.addEventListener('click', () => {
+    navMenu.classList.toggle('show');
+});
+</script>
+
+</body>
+</html>
